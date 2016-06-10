@@ -15,8 +15,10 @@ values are always strings.
 
 there are two ways to set a value:
 
-1. using `"`: typical usage similar to many other configuration file formats. ie, `name = "mason"`
+1. using `"`: typical usage similar to many other configuration file formats. technically, you can have multi-line quotes if you want to, but the recommended usage is with the second form if you want multi-line. ie, `name = "mason"`
 2. using `<<<` (heredoc-similar): put exactly 3 `<`, followed by 3 non-null and not newline characters of your choice. (no spaces in between). afterwards, put however much text you want, and the configuration parser will read everything until the same 3 characters are present again.
+
+please note that kagyari does not escape anything in double quotes. if you want to type the `"` character in a string, you will have to use the heredoc-similar method.
 
 here's a sample of kagyari configuration that may help you understand:
 ```
