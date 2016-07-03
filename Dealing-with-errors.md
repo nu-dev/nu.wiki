@@ -4,7 +4,7 @@ If you get an error message with `[ERR]` preceding, then that is a nu error mess
 
 If you get a `Segmentation fault` error message, that is an error with nu's internal core. Create an issue with the last message that you see in the log/output and create an issue, or [email ohnx](https://github.com/ohnx).
 
-## Exact errors
+## nu error messages
 
  - Parsing config errors: Try https://github.com/nu-dev/nu/wiki/Configuration
  - Duplicate output posts: See https://github.com/nu-dev/nu/wiki/Duplicate-output-posts
