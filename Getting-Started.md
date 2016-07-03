@@ -4,7 +4,9 @@ So you want to try out nu? Great! Let's get started.
 
 ## Prerequisites
 
-First, you will need to be running on Linux or Mac OS X. Sorry, Windows users! Afterwards, make sure you have a C compiler and git installed.
+First, you will need to be running on Linux or Mac OS X. Sorry, Windows users!
+
+Afterwards, make sure you have a C compiler and git installed.
 
 ### Linux
 If you already have git and a C compiler installed, you can skip this step.
