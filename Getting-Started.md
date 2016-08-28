@@ -55,4 +55,12 @@ Done! nu is now ready for consumption :smile:
 ## Creating a blog
 Now that nu is built, you may want to create your own blog. Copy the file `nu` into another folder where you want your blog.
 
-Once in that folder, run `./nu new .` to create a new 
+Once in that folder, run `./nu new .` to create a new blog environment. A configuration file will be created, along with some folders:
+
+ - `theme/` - a place to put themes for nu. You can create your own, or download the nu theme pack following the instructions [here]()
+ - `posts/` - output folder for posts (posts follow the naming convention `yyyy-mm-dd-Title.md`)
+ - `special/` - output folder for "special" posts (posts whose filenames do not follow)
+ - `resources/` - folder for resources such as images
+ - `raw/` - folder to put everything you write
+
+The main folder that matters is the `raw` folder, as this is where you put the files you want to see on your blog.5
