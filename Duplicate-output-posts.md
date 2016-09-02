@@ -13,7 +13,7 @@ Here's a list of characters that are removed:
  - `\`
  - `?`
 
-If the end result of the replacing ends with identical files, nu will bail out.
+If the end result of the replacing between two files ends up with the same end result filename, nu will not build the website.
 
 Here's an example:
  - Input file #1: `2015-05-10-Test post 1.md` -> `2015-05-10-Test-post-1.md`
