@@ -35,15 +35,9 @@ Change directory to the recently cloned repository:
 cd nu
 ```
 
-nu comes with a simple shell script to download and install dependencies. Once you're in the cloned repository folder, you can run it using
-
-```
-./build-deps.sh
-```
-
 ## Building
 
-Once the dependencies have been built, you're ready to build nu itself.
+Building nu will automatically fetch and build all the required dependencies.
 
 Still in terminal in the cloned repository folder, run:
 ```
@@ -59,8 +53,8 @@ Once in that folder, run `./nu new .` to create a new blog environment. A config
 
  - `theme/` - a place to put themes for nu. You can create your own, or download the nu theme pack following the instructions [here]()
  - `posts/` - output folder for posts (posts follow the naming convention `yyyy-mm-dd-Title.md`)
- - `special/` - output folder for "special" posts (posts whose filenames do not follow)
+ - `special/` - output folder for "special" posts (posts whose filenames do not follow the convention above)
  - `resources/` - folder for resources such as images
  - `raw/` - folder to put everything you write
 
-The main folder that matters is the `raw` folder, as this is where you put the files you want to see on your blog.5
+The main folder that matters is the `raw` folder, as this is where you put the files you want to see on your blog.
